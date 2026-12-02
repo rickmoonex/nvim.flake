@@ -25,6 +25,7 @@ vim.lsp.config("gopls", {
 		gopls = { staticcheck = true },
 	},
 })
+vim.lsp.config("templ", {})
 vim.lsp.config("rust_analyzer", {
 	settings = {
 		["rust-analyzer"] = {
@@ -60,6 +61,7 @@ vim.lsp.config("buf_ls", {})
 vim.lsp.config("emmet_language_server", {
 	filetypes = {
 		"html",
+		"templ",
 		"css",
 		"scss",
 		"less",
@@ -69,6 +71,7 @@ vim.lsp.config("emmet_language_server", {
 		"vue",
 		"svelte",
 	},
+	init_options = { includeLanguages = { templ = "html" } },
 })
 
 vim.lsp.enable({
@@ -79,6 +82,7 @@ vim.lsp.enable({
 	"nu-lint",
 	"zls",
 	"gopls",
+	"templ",
 	"rust_analyzer",
 	"html",
 	"cssls",

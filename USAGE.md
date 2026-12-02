@@ -173,6 +173,10 @@ nvim myfile.lua         # Open a file
 Go files use `gopls` for completion, navigation, diagnostics (including Staticcheck),
 and formatting. Use `<leader>gf` to format the current buffer.
 
+Templ files use the templ language server for Go-aware completion, navigation,
+diagnostics, and formatting, with Tree-sitter highlighting and HTML/Emmet completion.
+Use `<leader>gf` to format a templ file.
+
 ---
 
 ## Platform Support

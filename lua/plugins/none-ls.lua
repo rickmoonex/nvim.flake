@@ -17,5 +17,9 @@ vim.keymap.set("n", "<leader>gf", function()
   if vim.bo.filetype == "rust" then
     pcall(vim.cmd, "MaudFormat")
   end
-  vim.lsp.buf.format()
+  vim.lsp.buf.format({
+    filter = function(client)
+      return vim.bo.filetype ~= "templ" or client.name == "templ"
+    end,
+  })
 end, {})

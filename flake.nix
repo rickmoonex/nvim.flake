@@ -107,6 +107,7 @@
           clippy
           go
           gopls
+          templ
           vscode-langservers-extracted
           emmet-language-server
           buf
