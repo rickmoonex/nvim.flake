@@ -1,6 +1,7 @@
 local cmp = require("cmp")
 local cmp_autopairs = require("nvim-autopairs.completion.cmp")
 require("luasnip.loaders.from_vscode").lazy_load()
+vim.keymap.set({ "i", "s" }, "<C-j>", function() require("luasnip").jump(1) end)
 
 cmp.setup({
   snippet = {
